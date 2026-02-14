@@ -1,0 +1,18 @@
+STOCK MARKET REGIMES DATASET (2000-2026)
+============================================================
+
+Total Rows: 245,021
+Total Tickers: 39
+Date Range: 2000-01-03 00:00:00 to 2026-01-30 00:00:00
+
+Regime Distribution:
+regime_label
+Bull               103766
+Sideways            56668
+Bear                54939
+Crisis              29632
+High-volatility        16
+Name: count, dtype: int64
+
+Columns:
+['date', 'ticker', 'close', 'returns', 'volatility', 'regime_label', 'regime_confidence', 'macro_context', 'unemployment_rate', 'fed_funds_rate', 'cpi', '10y_treasury', '2y_treasury', 'vix']
